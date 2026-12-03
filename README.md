@@ -31,7 +31,8 @@ class Rift:
         "React",
         "SQL",
         "Godot",
-        "Lua"
+        "Lua",
+        "C#"
     ]
 
     currently_building = [
@@ -123,47 +124,90 @@ Steam integration → game lookup → achievement checkpoints → races → lead
 
 ---
 
-### 🎤 Karaokify
+### 🎶 YunYun Chart Forge
 
-An attempt to solve the extremely important problem of:
+> **Charting by hand is how They keep you from going outside.**
 
-> **"Why isn't there an easy way to turn a song + lyrics into an Melody Mania chart?"**
+A desktop app that turns a song folder into a playable custom track for **Yunyun Syndrome!? Rhythm Psychosis** (via YunYunLoader). Everything runs locally.
 
-Karaokify takes audio and lyrics and works towards automatically generating SingStar / MelodyMania-style karaoke charts.
+Song folder / USDB download → analysis → Easy / Normal / Hard / Expert charts → timeline editor → ZIP export.
 
-Current pipeline:
+Includes a built-in USDB downloader, a review list for notes it isn't sure about, range regeneration, and an optional BepInEx plugin that puts timed lyrics behind the notes.
 
-```text
-song.mp3
-   │
-   ├──► vocal separation
-   │
-   ├──► pitch detection
-   │
-   ├──► lyric alignment
-   │
-   └──► 🎤 karaoke chart
-```
-
-WORK IN PROGRESS
-
----
-
-### 🌐 DarkRift
-
-My personal website / digital home.
-
-More than a portfolio — it doubles as a collection of the random things I care about.
-
-Music history, collections, projects, experiments and eventually whatever else I decide deserves a database.
-
-**Live:** https://darkrift.vercel.app
+**Repo:** https://github.com/DarkRiftTsuyu/Yunyun-Chart-Forge
 
 <div align="center">
 
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge\&logo=ffmpeg\&logoColor=white)
+
+</div>
+
+---
+
+### 👻 Melody Mania Ghost
+
+> **A Mario Kart-style personal best ghost, but for singing.**
+
+A runtime mod for UltraStar Play / Melody Mania that records your best run of a song and brings it back as a second singer in its own lane, so you race your old self live.
+
+```text
+sing a song
+   │
+   ├──► record what the game heard + scored, per beat
+   │
+   ├──► save it as your personal best (json + mic wav)
+   │
+   └──► 👻 next time: PB lane + live score gap
+```
+
+Read-only by design: it never touches pitch detection, scoring, timing or mic input.
+
+**Repo:** https://github.com/DarkRiftTsuyu/MelodyManiaGhost
+
+<div align="center">
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge\&logo=unity\&logoColor=white)
+
+</div>
+
+---
+
+### 🎴 Rift Archive
+
+A single-player gacha collection game built with plain HTML, CSS and JavaScript. No backend, no framework.
+
+Single and 10-pulls, rarity pools, an SSR pity system, gem currency, inventory with duplicate tracking, collection stats, pull history and animated card reveals. Saves locally with `localStorage`.
+
+**Repo:** https://github.com/DarkRiftTsuyu/rift-archive
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/DarkRiftTsuyu/rift-archive/main/screenshots/ss1.png" width="700" alt="Rift Archive screenshot"/>
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)
+
+</div>
+
+---
+
+### 🏎️ BMAK-240 Tracker
+
+A multiplayer race tracker for completion races (set up for DOOM: The Dark Ages). Create a race, share the code, and everyone who joins sees the same leaderboard update live.
+
+Basically Checkpoint's single-file ancestor.
+
+**Repo:** https://github.com/DarkRiftTsuyu/BMAK-240-Tracker
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)
 
 </div>
 
@@ -182,6 +226,7 @@ Music history, collections, projects, experiments and eventually whatever else I
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge\&logo=lua\&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
 
 ### Frameworks / Tools
 
