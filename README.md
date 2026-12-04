@@ -105,20 +105,34 @@ I'll probably do it.
 
 ### 🏁 Checkpoint
 
-> **Every Game's a Race.**
+> **Race your rivals to 100% completion.**
 
-A competitive completion-racing platform where friends can race each other through the achievements / completion of basically any game.
+Started as a quick way to race friends through a game's achievements. It is now a full completionist platform.
 
-Steam integration → game lookup → achievement checkpoints → races → leaderboard.
+Pick a game → build a checklist or import its achievements → invite up to 7 rivals → tick off checkpoints live → first to 100% wins.
+
+```text
+checkpoint
+   ├── live races: presence, chat, deaths, head starts, best-of-3 series
+   ├── Steam, Xbox & PlayStation achievement sync
+   ├── rivals, clubs, communities, activity feed & messages
+   ├── XP, levels, badges, leaderboards & a hall of fame
+   ├── /watch spectator links + OBS overlay for streamers
+   ├── Discord bot, account linking & Rich Presence
+   ├── Windows desktop companion (tray app, .NET)
+   └── Premium via Stripe
+```
 
 **Live:** https://checkpoint-race.app
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge\&logo=astro\&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge\&logo=firebase\&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge\&logo=stripe\&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
 
 </div>
 
